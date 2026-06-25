@@ -1,0 +1,12 @@
+
+基本操作
+0. 如果exe文件无法运行：打开cmd安装串口库，命令：pip install pyserial
+1. 输入串口号，点击start 开始抓取fw log，同时UI界面会刷新数据，点击停止则停止抓log。
+2. 抓取的raw data放在当前的目录的com_tool目录。
+3. 解压的文件放在logs目录。当前目录也有一个fw_log_parsed.txt 为最近一次的解析的文件。
+
+
+
+二次开发或者debug
+1.在cmd 窗口单独运行main.py 脚本可以看到一些打印。
+2.打包成exe的命令：pyinstaller -F -w main.py （-w的意思是 去掉dos窗口），使用该打包命令，生成的文件在dist目录，复制生成的文件覆盖原来的exe文件，然后双击运行。
